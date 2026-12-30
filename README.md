@@ -1,186 +1,94 @@
-# 🚀 Vikas S Mirji — Developer Portfolio
+# Vikas S Mirji — Premium Developer Portfolio
 
-> A futuristic, highly interactive developer portfolio built with **React + Vite + Tailwind CSS + Framer Motion**.
+A modern, high-performance developer portfolio engineered with **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, and **React Three Fiber (Three.js)**.
 
-[![Tech Stack](https://img.shields.io/badge/React-18-61dafb?logo=react)](https://react.dev)
-[![Framer Motion](https://img.shields.io/badge/Framer%20Motion-11-ff0055?logo=framer)](https://www.framer.com/motion/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-3-38bdf8?logo=tailwindcss)](https://tailwindcss.com)
-
----
-
-## ✨ Features
-
-| Feature | Description |
-|---|---|
-| 🌌 Particle Background | Mouse-reactive particle field with neon glow |
-| ⌨️ Typing Animation | Cycling skill words with delete/retype effect |
-| 🖱️ Custom Cursor | Neon dot + lagging ring cursor |
-| 📊 Scroll Progress | Gradient progress bar at top of page |
-| 🎬 Loading Screen | Animated intro with gradient progress counter |
-| 🪟 Glassmorphism Cards | Frosted glass cards with neon borders |
-| 📱 Fully Responsive | Mobile & Desktop layouts |
-| 🔗 GitHub Stats | Live GitHub stats, top languages, streak |
-| 📬 Contact Form | Animated form with success state |
-| 🧭 Smooth Navigation | Scroll-spy navbar with mobile menu |
+Live at: [https://vikassmirji.dev](https://vikassmirji.dev)  
+GitHub Profile: [https://github.com/vikassm0007-arch](https://github.com/vikassm0007-arch)
 
 ---
 
-## 📁 Folder Structure
+## 🛠 Tech Stack
 
-```
-vikas-portfolio/
-├── public/
-│   └── favicon.svg
-├── src/
-│   ├── components/
-│   │   ├── CursorGlow.jsx        # Custom neon cursor
-│   │   ├── LoadingScreen.jsx     # Animated loading intro
-│   │   ├── Navbar.jsx            # Sticky scroll-spy nav
-│   │   ├── ParticleBackground.jsx # Canvas particle field
-│   │   ├── ScrollProgress.jsx    # Top progress bar
-│   │   └── TypingEffect.jsx      # Cycling text animation
-│   ├── sections/
-│   │   ├── About.jsx             # Terminal card + skill cards
-│   │   ├── Contact.jsx           # Social links + contact form
-│   │   ├── Footer.jsx            # Footer with back-to-top
-│   │   ├── GitHubStats.jsx       # Embedded GitHub stats
-│   │   ├── Goals.jsx             # Animated timeline with progress
-│   │   ├── Hero.jsx              # Full-viewport hero
-│   │   ├── Projects.jsx          # Animated project cards
-│   │   └── TechStack.jsx         # Tech cards with skill bars
-│   ├── App.jsx                   # Root component
-│   ├── index.css                 # Global styles + Tailwind
-│   └── main.jsx                  # React entry point
-├── index.html
-├── package.json
-├── postcss.config.js
-├── tailwind.config.js
-└── vite.config.js
-```
+- **Framework**: Next.js 14 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS with custom dark palette (`#08090D` background, `#14151B` surface, `#477BFF` blue, `#8B5CF6` violet)
+- **3D Graphics**: Three.js, `@react-three/fiber`, `@react-three/drei`
+- **Animations**: Framer Motion
+- **Smooth Scrolling**: Lenis
+- **Icons**: Lucide React + custom inline SVGs
+- **Typography**: Google Fonts via `next/font` (`Space Grotesk` headings, `Inter` body)
 
 ---
 
-## 🔧 Prerequisites
+## 🚀 Getting Started
 
-- **Node.js** v18+ — [Download here](https://nodejs.org/)
-- **npm** v9+ (comes with Node.js)
+### 1. Prerequisites
+- Node.js `18.18+` or `20+` / `24+`
+- npm or pnpm / yarn
 
-> ⚠️ **Note**: Node.js was not detected on this machine during build time. Please install it from [nodejs.org](https://nodejs.org) before proceeding.
-
----
-
-## 🏃 Running Locally
-
+### 2. Installation
+Clone the repository and install dependencies:
 ```bash
-# 1. Navigate to the project folder
-cd path\to\vikas-portfolio
-
-# 2. Install dependencies
+git clone https://github.com/vikassm0007-arch/portfolio.git
+cd portfolio
 npm install
-
-# 3. Start the development server
-npm run dev
-
-# 4. Open in your browser
-# http://localhost:5173
 ```
 
----
+### 3. Environment Variables
+Copy `.env.example` to `.env.local`:
+```bash
+cp .env.example .env.local
+```
 
-## 🏗️ Building for Production
+Configure your Resend API Key for the contact form:
+```env
+RESEND_API_KEY=re_your_api_key_here
+```
+> **Note**: If `RESEND_API_KEY` is omitted, the contact form automatically and gracefully falls back to opening the sender's default mail client (`mailto:`) with pre-filled subject and body, ensuring no message is ever lost.
 
+### 4. Running Locally
+Start the development server:
+```bash
+npm run dev
+```
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+### 5. Production Build
+Verify the production build and type checking:
 ```bash
 npm run build
-```
-
-Output will be in the `dist/` folder. You can preview it with:
-
-```bash
-npm run preview
+npm run start
 ```
 
 ---
 
-## 🚀 Deploying to Vercel
+## 🌐 Deploying to Vercel
 
-### Option 1: Vercel CLI
+The portfolio is optimized for zero-configuration deployment on **Vercel**:
 
-```bash
-# Install Vercel CLI globally
-npm install -g vercel
-
-# Deploy from the project folder
-vercel
-
-# Follow the prompts:
-# - Project name: vikas-portfolio
-# - Framework: Vite
-# - Build command: npm run build
-# - Output directory: dist
-```
-
-### Option 2: Vercel Dashboard (Recommended)
-
-1. Push this folder to a **GitHub repository**
-2. Go to [vercel.com](https://vercel.com) → **New Project**
-3. Import your GitHub repo
-4. Vercel auto-detects Vite — click **Deploy**
-5. Your site is live in ~60 seconds! 🎉
-
-**Custom Domain**: After deployment, go to Project Settings → Domains to add your domain.
+1. Push your repository to GitHub.
+2. Sign in to [Vercel](https://vercel.com) and click **"Add New Project"**.
+3. Select your repository and import it.
+4. In the **Environment Variables** section, add:
+   - `RESEND_API_KEY`: *(Optional)* Your Resend API key for direct email delivery.
+5. Click **Deploy**. Vercel will build and serve your portfolio globally on the Edge Network.
 
 ---
 
-## 🎨 Customization Guide
+## 📝 User Customization Checklist
 
-### Changing Content
-All personal data is directly in the section files:
+All content is managed through the single source of truth at `src/data/content.ts`. When new links or credentials become available, update them in that file:
 
-| What to change | Where |
-|---|---|
-| Name, title, buttons | `src/sections/Hero.jsx` |
-| Bio text, skills | `src/sections/About.jsx` |
-| Tech stack, skill % | `src/sections/TechStack.jsx` |
-| Projects | `src/sections/Projects.jsx` |
-| Goals, progress % | `src/sections/Goals.jsx` |
-| Contact links | `src/sections/Contact.jsx` |
-| GitHub username | `src/sections/GitHubStats.jsx` |
-
-### Adding Resume Download
-Replace the onClick handler in `Hero.jsx`:
-```jsx
-href="/resume.pdf"  // Add your resume to /public/resume.pdf
-download
-```
-
-### Changing Colors
-Edit CSS variables in `src/index.css`:
-```css
-:root {
-  --neon-cyan: #00f5ff;
-  --neon-purple: #bf5af2;
-  --neon-green: #39ff14;
-}
-```
+- [ ] **Certificate Verification URLs**:
+  - Open `src/data/content.ts` &rarr; `certificationsList`
+  - Update `verifyUrl: null` to your actual credential URLs (e.g., `https://verify.onwingspan.com/...` or Cisco verification links). The "Verify" button will automatically render as soon as a URL is populated.
+- [ ] **Project GitHub Repository URLs**:
+  - Open `src/data/content.ts` &rarr; `projectsList`
+  - Update `github: null` to your repository links for AccessAI, Digital Subsidy Platform, Scheme Check App, ETH Risk Engine, and Sudoku Solver as you make them public.
+- [ ] **Contact Form Resend Domain**:
+  - If you configure a custom domain in Resend, update the `from:` address in `src/app/api/contact/route.ts` from `onboarding@resend.dev` to your verified domain (e.g. `contact@vikassmirji.dev`).
 
 ---
 
-## 💡 Future Improvements
-
-| Idea | Difficulty |
-|---|---|
-| 🌍 3D interactive Three.js globe | ⭐⭐⭐ |
-| 🤖 AI chatbot assistant | ⭐⭐⭐⭐ |
-| 🖥️ Terminal/command palette navigation | ⭐⭐⭐ |
-| 📈 Live coding stats (WakaTime API) | ⭐⭐ |
-| 🌐 i18n multi-language support | ⭐⭐ |
-| ✉️ Real email via EmailJS/Resend | ⭐ |
-| 🌙 Light/dark mode toggle | ⭐ |
-| 📝 Blog section with MDX | ⭐⭐⭐ |
-| 🎮 Easter egg mini-game | ⭐⭐ |
-
----
-
-## 📝 License
-
-MIT © 2026 Vikas S Mirji
+## 📄 License
+MIT &copy; Vikas S Mirji. All rights reserved.

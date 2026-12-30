@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" rx="8" fill="#08090D" />
+  <rect x="1" y="1" width="30" height="30" rx="7" fill="#14151B" stroke="#477BFF" stroke-width="1" stroke-opacity="0.4" />
+  <defs>
+    <linearGradient id="vm-favicon-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#477BFF" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+  <path d="M 6 9 L 12 23 L 18 9" stroke="url(#vm-favicon-grad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <path d="M 18 23 L 18 9 L 23 17 L 28 9 L 28 23" stroke="url(#vm-favicon-grad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</svg>
